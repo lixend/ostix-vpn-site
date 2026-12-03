@@ -1,0 +1,20 @@
+/* Match the OSTIX web palette while retaining the Mini App's compact layout. */
+.shell .topbar{border-color:#f0d7c6;background:linear-gradient(145deg,#fffdfa,#fff2e7)}
+.shell .topbar nav a[aria-current]{background:#ffe5d4;color:#872c0e}
+.shell main > .intro,.shell .mini-home .mini-intro{
+  position:relative;isolation:isolate;box-sizing:border-box;
+  padding:clamp(16px,3vw,26px);padding-inline-end:clamp(88px,26%,168px);
+  margin:0 0 12px;border:1px solid #efd0bd;border-radius:20px;
+  background:linear-gradient(112deg,#fffdfa,#ffd9be);
+}
+.shell main > .intro::after,.shell .mini-home .mini-intro::after{
+  content:"";position:absolute;inset-inline-end:clamp(9px,2.1vw,22px);top:50%;
+  width:clamp(76px,20vw,142px);aspect-ratio:1;transform:translateY(-50%);
+  background:url("./logo-edeea9c94220.png") center/contain no-repeat;clip-path:polygon(50% 10.3%,55% 14%,64% 19.7%,75% 23.7%,81.3% 24.6%,82.2% 31%,82.7% 39%,82.4% 47%,81.2% 54%,79.4% 61%,76.8% 67%,72.6% 73%,66.8% 79%,59.5% 84%,50% 90%,40.5% 84%,33.2% 79%,27.4% 73%,23.2% 67%,20.6% 61%,18.8% 54%,17.6% 47%,17.3% 39%,17.8% 31%,18.7% 24.6%,25% 23.7%,36% 19.7%,45% 14%);
+  pointer-events:none;z-index:-1;
+}
+.shell .intro h1{font-size:clamp(28px,5.2vw,52px);line-height:1.04}
+.shell .intro p{font-size:14px;line-height:1.4}
+.shell .membership,.shell .mini-home-card,.shell .mini-quick-actions{border-color:#f0d6c5}
+.shell .plan-grid .plan{border-color:#eed6c6;background:#fffcf8}
+.shell .plan-grid .plan[aria-pressed=true]{border-color:#ca6d42;background:#fff0e4}

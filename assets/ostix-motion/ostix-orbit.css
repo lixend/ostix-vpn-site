@@ -1,0 +1,68 @@
+/* Reference-inspired orbital ribs. Only two SVG groups move with existing scroll state. */
+.ot-orbit{position:absolute;z-index:-1;pointer-events:none;width:min(113%,690px);height:auto;overflow:visible}
+.ot-orbit-near,.ot-orbit-far{transform-box:view-box;transform-origin:50% 50%}
+.ot-orbit-near{
+ transform:translate(calc(-8px - 10px*var(--ox-open)),calc(4px + 9px*var(--ox-open))) rotate(calc(-21deg + 34deg*var(--ox-open))) scale(calc(.58 + .32*var(--ox-open)),calc(.55 + .22*var(--ox-open)));
+}
+.ot-orbit-far{
+ transform:translate(calc(8px + 15px*var(--ox-open)),calc(-10px - 6px*var(--ox-open))) rotate(calc(19deg - 36deg*var(--ox-open))) scale(calc(.57 + .35*var(--ox-open)),calc(.58 + .20*var(--ox-open)));
+}
+.ox-stage .ox-coordinates{opacity:.36}
+
+/* Plans are an editorial price index, not a dashboard. */
+.web-heading.os-heading.ot-plans{min-height:160px;padding:24px 29px;grid-template-columns:1fr minmax(100px,.36fr);gap:15px;overflow:hidden;border:1px solid #edcdb8;border-radius:20px;background:#fffcf8;box-shadow:none}
+.ot-plans .os-copy{max-width:none}
+.ot-plans .ot-label,.ot-account .ot-label{display:flex;align-items:center;gap:7px;margin-bottom:8px;color:#934525;font-size:10px;font-weight:750;line-height:1.2;letter-spacing:.13em}
+.ot-plans .os-copy h1{font-size:clamp(39px,6.1vw,76px);color:#322016}
+.ot-plans .os-copy p{max-width:37ch}
+.ot-plan-index{justify-self:end;width:min(100%,200px);padding-left:17px;border-left:1px solid #edcdb8;color:#963510;align-self:stretch;display:flex;justify-content:center;flex-direction:column;gap:5px}
+.ot-index-caption{font-size:10px;font-weight:750;letter-spacing:.10em;color:#935438}
+.ot-index-figure{font-weight:780;line-height:.98;font-size:clamp(32px,5.3vw,63px);letter-spacing:-.08em;font-variant-numeric:tabular-nums}
+.ot-plan-bars{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-top:8px}
+.ot-plan-bars i{height:5px;border-radius:3px;background:#f6d5bd;transform-origin:left center}
+.ot-plan-bars i:nth-child(2){background:#b54215}
+.ot-plans + .web-plans{gap:9px}
+.ot-plans + .web-plans .web-plan{background:#fffcf8;border:1px solid #edcfbd;border-radius:14px;box-shadow:0 6px 15px #8f442712}
+.ot-plans + .web-plans .web-plan:where(:hover,[aria-pressed=true]){border-color:#a7441c;box-shadow:inset 0 0 0 1px #b15a352e}
+.ot-plans + .web-plans .web-plan.web-plan-recommended{background:linear-gradient(145deg,#fff1e0,#ffd9be);border-color:#d38761}
+.ot-plans + .web-plans .web-plan.web-plan-recommended[aria-pressed=true]{border-color:#a7441c}
+
+/* The account is a control panel. The real demo control gets the visual emphasis. */
+.web-heading.os-heading.ot-account{min-height:0;padding:13px 4px 12px;border:0;border-bottom:1px solid #ebcdbb;border-radius:0;background:none;box-shadow:none;grid-template-columns:1fr auto;overflow:visible}
+.ot-account .os-copy{max-width:none}
+.ot-account .os-copy h1{color:#2c1c18;font-size:clamp(32px,5.45vw,69px)}
+.ot-account .ot-label i{width:7px;height:7px;border-radius:50%;background:#c25425}
+.ot-account-mark{width:49px;height:49px;display:grid;place-items:center;align-self:center;border:1px solid #edc8af;background:#ffecdd;border-radius:15px;color:#993913}
+.ot-account-mark .icon{width:22px;height:22px}
+.ot-account + .web-account-grid .connection{
+ position:relative;isolation:isolate;overflow:hidden;color:#fff4ea;
+ background:radial-gradient(ellipse at 86% 9%,#743825 0%,transparent 58%),linear-gradient(130deg,#231918,#452720);
+ border:1px solid #824930;box-shadow:0 12px 30px #4c231b23;
+}
+.ot-account + .web-account-grid .connection::before{content:'';position:absolute;pointer-events:none;z-index:-1;right:-33%;top:-87%;width:112%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#fff0 0 22px,#f6a26b30 23px 24px,#fff0 25px 33px)}
+.ot-account + .web-account-grid .connection .connection-copy h2,
+.ot-account + .web-account-grid .connection .timer-value{color:#fff3e7}
+.ot-account + .web-account-grid .connection .connection-copy p{color:#f3c8ac}
+.ot-account + .web-account-grid .connection .connect-button{background:linear-gradient(150deg,#f39052,#dc642e);color:#2d190f;border:1px solid #ffb985;box-shadow:0 6px 14px #15070540;font-weight:760}
+.ot-account + .web-account-grid .connection .connect-button:focus-visible{outline:2px solid #ffdec6}
+.ot-account + .web-account-grid .web-account-side .web-panel{background:#fffaf6;border:1px solid #ecd2c3}
+
+@media(max-width:760px){
+ .ot-orbit{width:min(109%,420px)}
+ .ot-orbit-near{transform:translate(calc(-3px - 4px*var(--ox-open)),4px) rotate(calc(-19deg + 32deg*var(--ox-open))) scale(calc(.61 + .29*var(--ox-open)),calc(.61 + .19*var(--ox-open)))}
+ .ot-orbit-far{transform:translate(calc(4px + 7px*var(--ox-open)),-4px) rotate(calc(17deg - 34deg*var(--ox-open))) scale(calc(.61 + .27*var(--ox-open)),calc(.61 + .18*var(--ox-open)))}
+ .web-heading.os-heading.ot-plans{min-height:136px;padding:16px;grid-template-columns:1fr 76px;gap:12px}
+ .ot-plan-index{padding-left:8px}
+ .ot-index-caption{font-size:8px}
+ .ot-plan-bars{gap:3px}
+ .web-heading.os-heading.ot-account{padding:10px 0 12px;gap:9px}
+ .ot-account-mark{width:36px;height:36px;border-radius:11px}
+ .ot-account-mark .icon{width:17px;height:17px}
+}
+.ot-account + .web-account-grid .connection::before{left:auto;height:auto;transform:none;border:0;box-shadow:none;width:min(78%,460px);right:-19%;top:-59%}
+.ot-account + .web-account-grid .connection::after{content:none}
+.ot-account + .web-account-grid .connection .trial{
+ background:#2b1d1a;border:1px solid #aa694c;box-shadow:none;backdrop-filter:none;
+}
+.ot-account + .web-account-grid .connection .trial p{color:#efc9ad}
+.ot-account + .web-account-grid .connection .trial .timer{color:#ffd3a8}

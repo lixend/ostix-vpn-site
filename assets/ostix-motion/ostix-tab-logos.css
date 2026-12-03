@@ -1,0 +1,79 @@
+:root{--otr-silhouette:polygon(50% 10.3%,55% 14%,64% 19.7%,75% 23.7%,81.3% 24.6%,82.2% 31%,82.7% 39%,82.4% 47%,81.2% 54%,79.4% 61%,76.8% 67%,72.6% 73%,66.8% 79%,59.5% 84%,50% 90%,40.5% 84%,33.2% 79%,27.4% 73%,23.2% 67%,20.6% 61%,18.8% 54%,17.6% 47%,17.3% 39%,17.8% 31%,18.7% 24.6%,25% 23.7%,36% 19.7%,45% 14%)}
+.ox-stage .ox-coordinates{display:none}
+.ox-stage .ox-field{background:radial-gradient(ellipse at 56% 52%,#ffa24956,transparent 71%)}
+.ox-front .web-emblem .ostix-logo{z-index:1}
+.otr-seat{position:relative;display:grid;place-items:center;isolation:isolate;width:132px;height:132px;justify-self:end;align-self:center;pointer-events:none}
+.otr-seat>.ostix-logo,.otr-face .ostix-logo{display:block;width:100%;height:100%;object-fit:contain;clip-path:var(--otr-silhouette);z-index:1;mix-blend-mode:normal}
+.otr-ring.ot-orbit{position:absolute;height:auto;left:50%;top:50%;width:150%;max-width:none;transform:translate(-50%,-50%);transform-origin:center;z-index:0;pointer-events:none}
+.ox-front .otr-ring.ot-orbit{width:calc(150% + 3% * var(--ox-open,0))}
+.oa-dock .otr-ring{--otr-ring-ink:#ffd0a2;--otr-ring-soft:#e4a77d;width:155%}
+.oa-dock .oa-deck-plate,.oa-dock .oa-object{z-index:1}
+.otr-hidden>.ostix-logo,.otr-hidden>.otr-ring,.otr-hidden>.oa-object{visibility:hidden!important;opacity:0!important}
+.otr-flight-layer{position:fixed;inset:0;z-index:10;overflow:clip;pointer-events:none}
+.otr-flight{position:absolute;width:160px;height:160px;transform-origin:center;will-change:transform}
+.otr-face{position:absolute;inset:0;z-index:1;transform-origin:center;will-change:transform}
+.otr-face::before{content:'';position:absolute;inset:0;clip-path:var(--otr-silhouette);background:#d46829;transform:translate(4px,3px);z-index:-1}
+.web-heading.os-heading.ot-plans{grid-template-columns:minmax(0,1fr) 170px}
+.ot-plans .otr-plans{width:156px;height:156px;margin-block:-12px;margin-inline-end:12px}
+.ot-account .otr-account{width:99px;height:99px;margin-right:24px}
+.otr-support-header.os-heading{grid-template-columns:1fr minmax(100px,.36fr);background:linear-gradient(112deg,#fffdfa,#ffd9be);overflow:hidden}
+.otr-support-header .os-copy{max-width:none}
+.otr-support-header .ot-label{display:block;color:#9b461f;font-weight:750;line-height:1.22;font-size:10px;letter-spacing:.13em;margin-bottom:8px}
+/* The standalone Support mark fills more of its existing banner. */
+.otr-support-header.os-heading{grid-template-columns:minmax(0,1fr) 174px}
+.otr-support-header .otr-support{width:158px;height:158px;margin-block:-13px;margin-inline-end:12px}
+.web-plans .web-plan{position:relative;overflow:hidden}
+.otr-plan-beat .web-plan::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 30%,#ee9a5c2e 49%,transparent 68%);transform:translateX(-104%);animation:otr-plan-shine .35s cubic-bezier(.3,0,.23,1) .14s both}
+.otr-plan-beat .web-plan:nth-child(2)::after{animation-delay:.19s}
+.otr-plan-beat .web-plan:nth-child(3)::after{animation-delay:.24s}
+.otr-plan-beat .web-plan:nth-child(4)::after{animation-delay:.29s}
+.otr-plan-beat .web-plan:nth-child(5)::after{animation-delay:.34s}
+@keyframes otr-plan-shine{to{transform:translateX(104%)}}
+@media(max-width:760px){
+ .otr-seat{width:80px;height:80px}
+ .web-heading.os-heading.ot-plans{--ostix-plans-logo-size:clamp(88px,24vw,100px);grid-template-columns:minmax(0,1fr) var(--ostix-plans-logo-size)}
+ .ot-plans .otr-plans{width:var(--ostix-plans-logo-size);height:var(--ostix-plans-logo-size);margin-block:-10px;margin-inline-end:0}
+ .otr-support{margin-right:0}
+ .ot-account .otr-account{width:66px;height:66px;margin-right:6px}
+ .otr-support-header.os-heading{--ostix-support-size:clamp(88px,24vw,100px);grid-template-columns:minmax(0,1fr) var(--ostix-support-size);gap:10px}
+ .otr-support-header .otr-support{width:var(--ostix-support-size);height:var(--ostix-support-size);margin-block:-10px;margin-inline-end:0}
+ .ox-front .otr-ring.ot-orbit{width:calc(150% + 3% * var(--ox-open,0))}
+}
+.ot-account + .web-account-grid .connection .orb{position:relative;isolation:isolate;overflow:visible;background:#2e1d18;border:1px solid #d38d63;box-shadow:0 0 0 4px #f0a6711f}
+.ot-account + .web-account-grid .connection .orb[aria-pressed=true]{border-color:#ffbf81;background:#4c291d;box-shadow:0 0 0 4px #ffae633a}
+.ot-account + .web-account-grid .connection .orb .otr-account{position:absolute;inset:0;width:100%;height:100%;margin:0;--otr-ring-ink:#f4c293;--otr-ring-soft:#e0a37a}
+.ot-account + .web-account-grid .connection .orb .otr-ring{width:150%}
+.otr-hidden.web-emblem,.otr-settled.web-emblem{animation:none!important}
+
+/* Three differentiated orbit projections and their mirror reflections. The opaque shield remains in front of every orbit and marker. */
+.ox-front{transform:translate3d(0,calc(-7px + 10px * var(--ox-open,0)),0) rotate(calc(-2deg + 2deg*var(--ox-open,0))) scale(calc(1 - .07*var(--ox-open,0)))}
+.oa-dock .otr-ring.ot-orbit{width:150%}
+.oa-deck-back{transform:translate(-11%,8%) rotate(-12deg) scale(.92);opacity:.69}
+.oa-deck-mid{transform:translate(11%,8%) rotate(12deg) scale(.92);opacity:.69}
+
+.otr-plane{
+ transform-box:view-box;
+ transform-origin:50% 50%;
+ transform:rotate(var(--otr-plane-angle));
+}
+@media(prefers-reduced-motion:no-preference){
+ .otr-plane{animation:otr-plane-tilt var(--otr-plane-period) ease-in-out var(--otr-plane-phase) infinite;}
+}
+@keyframes otr-plane-tilt{
+ 0%,100%{transform:rotate(var(--otr-plane-angle)) scaleY(1)}
+ 50%{transform:rotate(var(--otr-plane-turn)) scaleY(var(--otr-plane-depth))}
+}
+.ox-front .web-emblem,.oa-dock{isolation:isolate}
+.ox-front .web-emblem>.ostix-logo,.otr-seat>.ostix-logo,.oa-dock .oa-object,.otr-face{position:relative;z-index:2}
+.oa-dock .oa-object,.otr-face{position:absolute}
+
+.otr-beacon{pointer-events:none}
+.otr-beacon-core{fill:var(--otr-beacon-ink,#b85325);stroke:#fff1df;stroke-width:1.6}
+.otr-beacon-aura{fill:var(--otr-beacon-ink,#b85325);opacity:.19}
+.oa-dock .otr-ring,.ot-account + .web-account-grid .connection .orb .otr-ring{--otr-beacon-ink:#ffb77b}
+@media(prefers-reduced-motion:reduce){.otr-beacon{display:none}}
+
+.otr-orbit-line{stroke-width:.84px}
+.otr-orbit-line-strong{stroke-width:1.02px}
+.otr-beacon-core{fill:var(--otr-beacon-ink,#a94720)}
+.otr-beacon-aura{fill:var(--otr-beacon-ink,#a94720);opacity:.21}
