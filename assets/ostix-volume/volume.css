@@ -1,0 +1,6 @@
+.ostix-volume-art{position:absolute;inset:0;pointer-events:none;visibility:hidden}
+.ox-stage .ostix-volume-art{inset:0 -1% 0 2%}
+.ostix-volume-art canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+.ostix-volume-ready .ostix-volume-art{visibility:visible}
+.ostix-volume-ready .ox-rig,.ostix-volume-ready .oa-dock,.ostix-volume-ready .oa-orbits{visibility:hidden}
+@media(max-width:760px){.ox-stage .ostix-volume-art{inset:0 0 0 0}.oa-art .ostix-volume-art{inset:0 1% 0 0}}

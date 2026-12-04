@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 100 100">
+<defs>
+ <path id="shield" d="M50 10.7C57.4 17.1 70.2 22.9 80.3 24.5C81.3 24.7 81.7 25.3 81.9 26.8C85.3 51.2 80.2 70.7 51.5 89C50.6 89.6 49.4 89.6 48.5 89C19.8 70.7 14.7 51.2 18.1 26.8C18.3 25.3 18.7 24.7 19.7 24.5C29.8 22.9 42.6 17.1 50 10.7Z"/>
+ <linearGradient id="l" x2=".82" y2="1"><stop stop-color="#f0eef0"/><stop offset=".37" stop-color="#a7a9ae"/><stop offset=".67" stop-color="#c1c0c2"/><stop offset="1" stop-color="#696971"/></linearGradient>
+ <linearGradient id="r" x1=".2" y1="0" x2=".84" y2="1"><stop stop-color="#c9c8ce"/><stop offset=".39" stop-color="#777a83"/><stop offset=".68" stop-color="#a8aab1"/><stop offset="1" stop-color="#575860"/></linearGradient>
+ <linearGradient id="trim" x1=".18" y1="0" x2=".78" y2="1"><stop stop-color="#dcdce1"/><stop offset=".26" stop-color="#fffffd"/><stop offset=".47" stop-color="#85858c"/><stop offset=".72" stop-color="#e6e3e3"/><stop offset="1" stop-color="#79777f"/></linearGradient>
+ <radialGradient id="rivet" cx=".28" cy=".21" r=".72"><stop stop-color="#fff"/><stop offset=".40" stop-color="#d9d7d8"/><stop offset=".79" stop-color="#a6a4a8"/><stop offset="1" stop-color="#41444c"/></radialGradient>
+ <pattern id="brush" width="4" height="3" patternUnits="userSpaceOnUse"><path d="M0 .6h4M0 2.1h4" stroke="#fff" stroke-opacity=".14" stroke-width=".11"/><path d="M0 1.1h4" stroke="#20252c" stroke-opacity=".09" stroke-width=".14"/></pattern>
+</defs>
+<path d="M0 0H100V100H0Z" fill="#777881"/>
+<use href="#shield" fill="url(#trim)" stroke="#55545d" stroke-width=".85"/>
+<g transform="translate(50 50) scale(.91 .93) translate(-50 -50)">
+ <use href="#shield" fill="url(#l)" stroke="#434650" stroke-width=".52"/>
+ <path d="M50 12.1C61 20.5 70.6 23.7 80.5 25.5C83 53.6 76.2 71.2 50 88Q53.6 57 50 12.1Z" fill="url(#r)"/>
+ <use href="#shield" fill="url(#brush)"/>
+ <path d="M50 13.2Q53.7 56.3 50 87.6M23 31Q35 28.5 45 21.3M55 21.3Q66 29 77 31" fill="none" stroke="#fff" stroke-opacity=".52" stroke-width=".44"/>
+ <path d="M50.65 15.6Q54.6 56.3 50.63 84.9" fill="none" stroke="#55535c" stroke-opacity=".56" stroke-width=".48"/>
+ <path d="M24.4 34.8Q26 47.8 30.7 57.4L34.3 58.2L33.4 53.1M75.6 34.8Q74 47.8 69.3 57.4L65.7 58.2L66.6 53.1" fill="none" stroke="#555960" stroke-opacity=".54" stroke-width=".43"/>
+</g>
+<g fill="url(#rivet)" stroke="#575560" stroke-width=".29">
+ <circle cx="23.3" cy="31.2" r="1.45"/><circle cx="22.2" cy="42.7" r="1.38"/><circle cx="26.2" cy="56.4" r="1.35"/><circle cx="34.4" cy="69.8" r="1.26"/>
+ <circle cx="76.7" cy="31.2" r="1.45"/><circle cx="77.8" cy="42.7" r="1.38"/><circle cx="73.8" cy="56.4" r="1.35"/><circle cx="65.6" cy="69.8" r="1.26"/>
+</g>
+</svg>
