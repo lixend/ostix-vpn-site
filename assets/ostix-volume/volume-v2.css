@@ -1,0 +1,21 @@
+.ostix-volume-art{position:absolute;inset:0;pointer-events:none;visibility:hidden}
+.ox-stage .ostix-volume-art{inset:0 -1% 0 2%}
+.ostix-volume-art canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+.ostix-volume-ready .ostix-volume-art{visibility:visible}
+.ostix-volume-ready .ox-rig,.ostix-volume-ready .oa-dock,.ostix-volume-ready .oa-orbits{visibility:hidden}
+@media(max-width:760px){.ox-stage .ostix-volume-art{inset:0 0 0 0}.oa-art .ostix-volume-art{inset:0 1% 0 0}}
+
+/* Hidden means no old pixels, even if a nested logo has its own visibility. */
+.ostix-volume-ready .ox-rig[hidden],
+.ostix-volume-ready .oa-dock[hidden],
+.ostix-volume-ready .oa-orbits[hidden]{display:none!important}
+.ostix-stage-in-transit{opacity:0!important}
+.ostix-journey-still{
+ position:absolute;display:block;inset:50% auto auto 50%;object-fit:contain;
+ transform:translate(-50%,-50%);pointer-events:none;
+}
+.ostix-journey-icon{
+ position:absolute;inset:0;display:grid;place-items:center;
+ color:#993913;background:#ffecdd;border:1px solid #edc8af;border-radius:28%;
+}
+.ostix-journey-icon .icon{width:45%;height:45%}
