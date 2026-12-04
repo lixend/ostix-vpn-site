@@ -1,0 +1,69 @@
+/* Match the OSTIX web palette while retaining the Mini App's compact layout. */
+.shell .topbar{border-color:#f0d7c6;background:linear-gradient(145deg,#fffdfa,#fff2e7)}
+.shell .topbar nav a[aria-current]{background:#ffe5d4;color:#872c0e}
+.shell main > .intro,.shell .mini-home .mini-intro{
+  position:relative;isolation:isolate;box-sizing:border-box;
+  padding:clamp(16px,3vw,26px);padding-inline-end:clamp(88px,26%,168px);
+  margin:0 0 12px;border:1px solid #efd0bd;border-radius:20px;
+  background:linear-gradient(112deg,#fffdfa,#ffd9be);
+}
+.shell main > .intro::after,.shell .mini-home .mini-intro::after{
+  content:"";position:absolute;inset-inline-end:clamp(9px,2.1vw,22px);top:50%;
+  width:clamp(76px,20vw,142px);aspect-ratio:1;transform:translateY(-50%);
+  background:url("./logo-edeea9c94220.png") center/contain no-repeat;clip-path:polygon(50% 10.3%,55% 14%,64% 19.7%,75% 23.7%,81.3% 24.6%,82.2% 31%,82.7% 39%,82.4% 47%,81.2% 54%,79.4% 61%,76.8% 67%,72.6% 73%,66.8% 79%,59.5% 84%,50% 90%,40.5% 84%,33.2% 79%,27.4% 73%,23.2% 67%,20.6% 61%,18.8% 54%,17.6% 47%,17.3% 39%,17.8% 31%,18.7% 24.6%,25% 23.7%,36% 19.7%,45% 14%);
+  pointer-events:none;z-index:-1;
+}
+.shell .intro h1{font-size:clamp(28px,5.2vw,52px);line-height:1.04}
+.shell .intro p{font-size:14px;line-height:1.4}
+.shell .membership,.shell .mini-home-card,.shell .mini-quick-actions{border-color:#f0d6c5}
+.shell .plan-grid .plan{border-color:#eed6c6;background:#fffcf8}
+.shell .plan-grid .plan[aria-pressed=true]{border-color:#ca6d42;background:#fff0e4}
+
+/* Compact version of the website's three-shield composition. */
+.shell .mini-home .mini-intro{
+  display:flex;flex-direction:column;justify-content:center;overflow:hidden;
+  min-height:clamp(128px,28vw,188px);padding-inline-end:clamp(130px,38%,310px);
+  background:radial-gradient(ellipse at 82% 50%,#ffd1ad 0%,transparent 55%),#fff9f3;
+}
+.shell .mini-home .mini-intro::before{
+  content:"";pointer-events:none;position:absolute;z-index:-1;
+  inset-inline-end:clamp(4px,2vw,30px);top:50%;
+  width:clamp(135px,35vw,315px);aspect-ratio:620/500;
+  transform:translateY(-50%);background:url("./ostix-mini-orbits.svg") center/contain no-repeat;
+}
+.shell .mini-home .mini-intro::after{
+  width:clamp(86px,22vw,195px);
+  inset-inline-end:clamp(28.5px,8.5vw,90px);
+  animation:ostix-mini-float 5.2s ease-in-out infinite;
+}
+.shell .mini-home .intro h1{font-size:clamp(27px,6.6vw,57px)}
+.shell .mini-home .intro p{max-width:38ch;line-height:1.35}
+@keyframes ostix-mini-float{0%,100%{transform:translateY(-50%)}50%{transform:translateY(calc(-50% - 3px))}}
+@media(prefers-reduced-motion:reduce){
+  .shell .mini-home .mini-intro::after{animation:none}
+}
+
+.shell .mini-motion-header{--mini-art:clamp(86px,22vw,158px);--mini-art-edge:clamp(16px,5vw,58px)}
+.shell .mini-motion-header.mini-motion-orbital{
+  --mini-orbit:clamp(135px,35vw,248px);
+  --mini-orbit-edge:clamp(4px,2vw,30px);
+  --mini-art-edge:calc(var(--mini-orbit-edge) + (var(--mini-orbit) - var(--mini-art))/2);
+  min-height:clamp(130px,26vw,178px);padding-inline-end:clamp(136px,38%,310px);
+  background:radial-gradient(ellipse at 82% 50%,#ffd1ad 0%,transparent 55%),#fff9f3;
+}
+.shell .mini-motion-header.mini-motion-orbital::before{
+  content:"";pointer-events:none;position:absolute;z-index:-1;
+  inset-inline-end:var(--mini-orbit-edge);top:50%;
+  width:var(--mini-orbit);aspect-ratio:620/500;
+  transform:translateY(-50%);background:url("./ostix-mini-orbits.svg") center/contain no-repeat;
+}
+.shell .mini-motion-header.mini-motion-header::after{content:none;animation:none}
+.mini-motion-mark,.mini-motion-flight{
+  display:block;object-fit:contain;clip-path:polygon(50% 10.3%,55% 14%,64% 19.7%,75% 23.7%,81.3% 24.6%,82.2% 31%,82.7% 39%,82.4% 47%,81.2% 54%,79.4% 61%,76.8% 67%,72.6% 73%,66.8% 79%,59.5% 84%,50% 90%,40.5% 84%,33.2% 79%,27.4% 73%,23.2% 67%,20.6% 61%,18.8% 54%,17.6% 47%,17.3% 39%,17.8% 31%,18.7% 24.6%,25% 23.7%,36% 19.7%,45% 14%);pointer-events:none;
+}
+.mini-motion-mark{
+  position:absolute;z-index:-1;width:var(--mini-art);height:var(--mini-art);
+  inset-inline-end:var(--mini-art-edge);top:50%;transform:translateY(-50%);
+}
+.mini-mark-in-flight{visibility:hidden!important}
+.mini-motion-flight{position:fixed;z-index:20;inset:0 auto auto 0;width:128px;height:128px;margin:0}
